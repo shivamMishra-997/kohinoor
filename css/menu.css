@@ -1,0 +1,8 @@
+/* Menu page only: keeps scrolling light while ~27 photos are on screen */
+/* width/height attributes on the photos must not force a 750px-tall image */
+.tile img{height:auto}
+/* a live blur over a wall of photos is the costliest thing to repaint on every frame */
+.nav{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(255,239,201,.97)}
+/* no hover animation on tiles, so scrolling under the cursor triggers no work */
+.tile,.tile img{transition:none}
+.tile:hover,.tile:hover img{transform:none}
