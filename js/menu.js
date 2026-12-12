@@ -24,7 +24,7 @@ const P={
   'Hyderabadi Chicken Biryani':'https://images.pexels.com/photos/20642812/pexels-photo-20642812.jpeg',
   'Gulbarga Chicken Tahari':'https://images.pexels.com/photos/7438982/pexels-photo-7438982.jpeg',
   'Kohinoor Special Chicken Dum Biryani (Full)':'https://images.pexels.com/photos/34159109/pexels-photo-34159109.jpeg',
-  'Hyderabadi Chicken 65':'https://images.pexels.com/photos/41076599/pexels-photo-41076599.jpeg',
+  'Hyderabadi Chicken 65':'https://images.pexels.com/photos/29173110/pexels-photo-29173110.jpeg',
   'Mutton Zafrani Dum Biryani':'https://images.pexels.com/photos/7394819/pexels-photo-7394819.jpeg',
   'Mutton Tahari (House Specialty)':'https://images.pexels.com/photos/7353393/pexels-photo-7353393.jpeg',
   'Egg Dum Biryani':'https://images.pexels.com/photos/31537385/pexels-photo-31537385.jpeg',
